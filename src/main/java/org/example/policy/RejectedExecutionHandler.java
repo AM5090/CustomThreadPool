@@ -1,4 +1,7 @@
 package org.example.policy;
 
-public class RejectedExecutionHandler {
+import org.example.core.CustomThreadPoolExecutor;
+
+public interface RejectedExecutionHandler {
+  void reject(Runnable task, CustomThreadPoolExecutor executor);
 }
